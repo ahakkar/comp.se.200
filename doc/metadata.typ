@@ -10,7 +10,8 @@
 
 // Common metadata.
 
-#let author = "Firstname Lastname"
+#let author = "Antti Hakkarainen K79735
+Mikko Partanen 151688533"
 
 // Insert your examiners here.
 // They will be automatically mentioned in the document metadata.
@@ -142,9 +143,9 @@
 // - doctoralThesisType and tohtorinTyönTyyppi
 //
 
-#let thesisType = tauthesis.doctoralThesisType
+#let thesisType = tauthesis.mastersThesisType
 
-#let työnTyyppi = tauthesis.tohtorinTyönTyyppi
+#let työnTyyppi = tauthesis.diplomiTyönTyyppi
 
 //// Finnish metadata.
 
@@ -158,11 +159,11 @@
 
 //// English metadata.
 
-#let faculty = "Faculty"
+#let faculty = "Faculty of Information Technology and Communication Sciences"
 #let keywords = ("keyword1", "keyword2", "...")
 #let location = "Tampere"
-#let subtitle = "Descriptive Subtitle" // or none without the ""
-#let maintitle = "Thesis Title"
+#let subtitle = "" // or none without the ""
+#let maintitle = "E-Commerce application test plan"
 #let thesisProgramme = "Thesis programme"
 #let university = "Tampere University"
 
@@ -188,13 +189,13 @@
 
 // Choose whether to include certain frontmatter sections.
 
-#let includeGlossary = true
+#let includeGlossary = false
 
-#let includeListOfFigures = true
+#let includeListOfFigures = false
 
-#let includeListOfTables = true
+#let includeListOfTables = false
 
-#let includeListOfListings = true
+#let includeListOfListings = false
 
 // Choose your fonts. Remember that they need to exist on
 // your system for Typst to find them.

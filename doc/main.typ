@@ -12,7 +12,7 @@
 
 //// Import the tauthesis module and document metadata.
 
-#import "@preview/scholarly-tauthesis:0.23.1" as tauthesis
+#import "tauthesis.typ" as tauthesis
 
 #import "metadata.typ"
 
@@ -24,7 +24,7 @@
 
 #let abstractContents = include "frontmatter/abstract.typ"
 
-#let prefaceContents = include "frontmatter/preface.typ"
+#let prefaceContents = none
 
 #let aiDisclaimerContents = include "frontmatter/use-of-ai.typ"
 
