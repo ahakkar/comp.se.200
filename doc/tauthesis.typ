@@ -1372,14 +1372,12 @@
 				columns: 1,
 				row-gutter: 0.7em,
 				.. if language == finnish {
-					(
-						työnTyyppi,
+					(		
 						tiedekunta,
 						localizeMonthFi(date.month()) + sym.space.nobreak + str(date.year()),
 					)
 				} else {
-					(
-						thesisType,
+					(		
 						faculty,
 						date.display("[month repr:long] [year]"),
 					)
