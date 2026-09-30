@@ -33,6 +33,11 @@ typst compile main.typ   # build PDF
 typst watch main.typ     # rebuild on save
 ```
 
+For missing fonts you can use for example this which uses the bundled fonts at /doc/fonts
+```sh
+typst watch main.typ --font-path fonts
+```
+
 Replace `main.typ` with the project's entry file if it is named differently.
 The first build needs internet to download the template package (cached afterwards).
 
