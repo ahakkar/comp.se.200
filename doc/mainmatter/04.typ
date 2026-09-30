@@ -16,3 +16,23 @@
 = Tests <tests>
 
 Test contents
+
+== In-text citations <in-text-citations>
+
+For the unit testing of the library: Give short explanation of the general principles you shall apply when designing the unit tests 
+
+== In addition <in-addition>
+
+Provide detailed unit tests for two of the selected utility library functions. 
+
+No AI usage allowed in this section (due to upcoming instructions in phase 2 for comparing human created tests with AI generated) 
+
+Design comprehensive set of unit tests for at least two of the utility library functions. You do not need to provide the code for them yet, but used parameters and expeted results/behavior and purpose of the test case is enough. Note also if you need to stub anything for their unit testing. 
+
+== Other testing <other-testing>
+
+What kind of other testing should be performed in the context of the e-commerce store, given what you know from the description and the e2e scenarios you created. The depth of the testing? What is important? What are potential risky areas? Provide guidance for the testers 
+
+Even if the actual test implementation in the 2nd phase will be more limited, this section is expected to discuss testing beyond unit tests. 
+
+== AI and testing <ai-testing>

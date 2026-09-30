@@ -15,5 +15,20 @@
 
 = Context of testing <context>
 
-Effective written communication requires both sound content and clear style.
-Keep the layout of your thesis neat and pay attention to your writing style.
+== Scenarios <scenarios>
+
+- Käyttäjä tekee ostoksia 
+- Käyttäjä muuttaa ostoksiaan 
+- Valuutta? 
+- Käyttäjä/Käyttäjät ostavat samoja tuotteita jotka loppuvat? 
+- Käyttäjän ostohistoria 
+
+== Testing scope <testing-scope>
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum
+
+== Testing related assumptions <testing-assumptions>
+
+Oletetaan käyttäjän internet-yhteyden olevan riittävä 
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum
