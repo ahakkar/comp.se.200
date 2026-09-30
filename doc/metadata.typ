@@ -55,14 +55,14 @@ Mikko Partanen 151688533"
  * Valid values are "yaml" for Hayagriva and "bib" for BibLaTeX.
 ***/
 
-#let bibFileSuffix = "yaml"
+#let bibFileSuffix = "bib"
 
 /**
  * Set this to false if you are an international student and do
  * not need a Finnish abstract.
 ***/
 
-#let includeFinnishAbstract = true
+#let includeFinnishAbstract = false
 
 /**
  * Set this to true before compiling your document, if you intend
@@ -214,7 +214,7 @@ Mikko Partanen 151688533"
 // NOTE that maximum accessibility sometimes means
 // wonky-looking letters.
 
-#let textFont = "Roboto"
+#let textFont = "Aptos"
 
 #let mathFont = "STIX Two Math"
 

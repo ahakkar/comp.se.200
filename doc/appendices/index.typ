@@ -8,11 +8,7 @@
 // thesis there.
 //
 
-#let appendixFiles = (
-  "A.typ",
-  "B.typ",
-  "C.typ",
-)
+#let appendixFiles = ( "" )
 
 #for file in appendixFiles {
   include file

@@ -1517,8 +1517,6 @@
 				maintitle + checkSubtitleFn(subtitle),
 			),
 			university,
-			thesisProgramme,
-			thesisType,
 			date.display("[month repr:long] [year]"),
 		)
 
@@ -1546,20 +1544,6 @@
 	#abstractContent
 
 	#set par(justify: false)
-
-	#if language == finnish [
-
-		*Avainsanat:* #avainsanat.join(", ")
-
-		Tämän julkaisun alkuperäisyys on tarkastettu Turnitin Originality -ohjelmalla.
-
-	] else [
-
-		*Keywords:* #keywords.join(", ")
-
-		The originality of this thesis has been checked using the Turnitin Originality service.
-
-	]
 
 ]
 
@@ -2630,6 +2614,99 @@
 	set heading(numbering: none, outlined: false, bookmarked: true)
 
 	set par( justify : true )		
+
+	
+	if language == finnish {
+		abstract(
+			author,
+			maintitle,
+			subtitle,
+			university,
+			faculty,
+			thesisProgramme,
+			thesisType,
+			keywords,
+			otsikko,
+			alaotsikko,
+			koulu,
+			tiedekunta,
+			tutkintoOhjelma,
+			työnTyyppi,
+			avainsanat,
+			tiivistelmänSisältö,
+			finnish,
+			physicallyPrinted,
+			colorSeparatorLines,
+		)
+		abstract(
+			author,
+			maintitle,
+			subtitle,
+			university,
+			faculty,
+			thesisProgramme,
+			thesisType,
+			keywords,
+			otsikko,
+			alaotsikko,
+			koulu,
+			tiedekunta,
+			tutkintoOhjelma,
+			työnTyyppi,
+			avainsanat,
+			abstractContents,
+			english,
+			physicallyPrinted,
+			colorSeparatorLines,
+		)
+	} else if language == english {
+		abstract(
+			author,
+			maintitle,
+			subtitle,
+			university,
+			faculty,
+			thesisProgramme,
+			thesisType,
+			keywords,
+			otsikko,
+			alaotsikko,
+			koulu,
+			tiedekunta,
+			tutkintoOhjelma,
+			työnTyyppi,
+			avainsanat,
+			abstractContents,
+			english,
+			physicallyPrinted,
+			colorSeparatorLines,
+		)
+		if includeFinnishAbstract {
+			abstract(
+				author,
+				maintitle,
+				subtitle,
+				university,
+				faculty,
+				thesisType,
+				thesisProgramme,
+				keywords,
+				otsikko,
+				alaotsikko,
+				koulu,
+				tiedekunta,
+				tutkintoOhjelma,
+				työnTyyppi,
+				avainsanat,
+				tiivistelmänSisältö,
+				finnish,
+				physicallyPrinted,
+				colorSeparatorLines,
+			)
+		}
+	} else {
+		panic( templateName + ": received an unknown language " + language + ". Must be one of {\"fi\", \"en\"}" )
+	}
 
 	// Adjust how ToC entries appear in their respective listings.
 
