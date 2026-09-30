@@ -1,0 +1,4 @@
+{
+  "tinymist.exportPdf": "onType",
+  "tinymist.outputPath": "$root/target/$dir/$name"
+}
