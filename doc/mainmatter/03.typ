@@ -16,7 +16,7 @@
 = Tools and reporting <tools>
 
 Since JavaScript is often a just-in-time compiled language, it requires a JavaScript runtime environment.
-At minimum the tools used should be additionally able to run tests for JavaScript files, and generate test coverage reports.
+Based on provided project requirements, at minimum the tools used should be additionally able to run tests for JavaScript files, and generate test coverage reports.
 Some of the most popular choices to run JavaScript locally are Node.Js, Bun and Deno.
 They all achieve roughly the same goals with different technical solutions.
 Both Deno and Bun are written with Rust, while Node.js is written with C++. 
@@ -47,29 +47,38 @@ We can only make a recommendation about the testing tools and testing environmen
 
 == Testing environment <testing-environment>
 
-_Describe the testing environment, the tools used and their purpose_
-
 For the simplicity of unit testing environment only, we recommend choosing *Bun*.
 Bun has no dependencies and requires no extra packages for testing. 
 If it does not work out based on limited amount of unit in phase one, we can switch to Node.js and Jest for phase two. 
 Bun's Jest-style tests are easily enough portable in that case.
 
-The Bun binary can be used to run tests with `bun test`, with `expect`, `describe`, hooks and built-in mocking.
-Coverage is built-in with `bun test --coverage`, and it can produce an lcov-file with `-coverage-reporter=lcov`.
+Bun can be installed for example with these three methods @bun-install:
+- macOS & Linux: `curl -fsSL https://bun.com/install | bash`
+- Windows: `powershell -c "irm bun.sh/install.ps1|iex"`
+- Npm: `npm install -g bun`
+
+After installation, the Bun binary can be used to run tests with `bun test`, with `expect`, `describe`, hooks and built-in mocking.
+Test coverage is built-in with `bun test --coverage`, and it can produce an lcov-file with `-coverage-reporter=lcov`.
 Coveralls accepts lcov, and the Coveralls GitHub Action can upload it from a GitHub Actions job.
+For GitHub Actions a `.yaml` file must be created which defines how the test Action works.
 
 
 
 == Reporting <reporting>
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum
+_Instruct how and what things should be reported as the testing is ongoing and afterwards.
+E.g. Test progress? Results? Other test deliverables._
+
+- this document is a snapshot
+- github automation on each push to main generates junit xml, console output and coveralls?
+- dedicated test_status.md where we manually document how much testing has been done to each file?
 
 == Defect tracking <defect-tracking>
 
-Details about defect tracking, E.g. tool to be used, what information of defect life cycle we want to track, explanation of criticality and priority levels of bugs, bug templates. 
+_Details about defect tracking, E.g. tool to be used, what information of defect life cycle we want to track, explanation of criticality and priority levels of bugs, bug templates._ 
+
+- issues found are manually raised as github issues, documenting the bug, and its severity?
+- perhaps bug reporting template to github, or to this document as an appendix?
 
 == Metrics and quality gates <metrics-quality>
 
