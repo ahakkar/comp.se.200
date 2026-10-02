@@ -163,7 +163,7 @@ Mikko Partanen 151688533"
 #let keywords = ("keyword1", "keyword2", "...")
 #let location = "Tampere"
 #let subtitle = "" // or none without the ""
-#let maintitle = "E-Commerce application test plan"
+#let maintitle = "E-Commerce application\ntest plan"
 #let thesisProgramme = "Thesis programme"
 #let university = "Tampere University"
 
