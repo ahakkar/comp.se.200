@@ -38,9 +38,27 @@ It is the simplest to get started with, just run a single pre-compiled binary.
 It comes with a runtime, package manager, bundler, test runner and native TypeScript and JSX support.
 Bun can also create test coverage files in many formats, including lcov, which can be directly plugged into GitHub Coveralls CI Action.
 
+Bun's test runner mimics Jest, while Node's built-in runner has its own node:assert style bundled.
+Jest and many other testing related tools are available for Node.js as separate packages.
+
+For E2E tests Playwright is a common choice, which can be used to automate browser testing with many languages like JavaScript, Python, C\# and Java.
+Since the production environment of the project has not been defined, it is rather difficult to say with absolute certainty which tools should be chosen.
+We can only make a recommendation about the testing tools and testing environment.
+
 == Testing environment <testing-environment>
 
-Describe the testing environment, the tools used and their purpose 
+_Describe the testing environment, the tools used and their purpose_
+
+For the simplicity of unit testing environment only, we recommend choosing *Bun*.
+Bun has no dependencies and requires no extra packages for testing. 
+If it does not work out based on limited amount of unit in phase one, we can switch to Node.js and Jest for phase two. 
+Bun's Jest-style tests are easily enough portable in that case.
+
+The Bun binary can be used to run tests with `bun test`, with `expect`, `describe`, hooks and built-in mocking.
+Coverage is built-in with `bun test --coverage`, and it can produce an lcov-file with `-coverage-reporter=lcov`.
+Coveralls accepts lcov, and the Coveralls GitHub Action can upload it from a GitHub Actions job.
+
+
 
 == Reporting <reporting>
 
