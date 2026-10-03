@@ -15,8 +15,6 @@
 
 = Introduction <introduction>
 
-Short introduction to the contents of the document 
-
 == Purpose and contents
 
 This document presents the current test plan for an e-commerce application which sells food products from various small producers. 
@@ -27,4 +25,4 @@ The document also describes several of the main user scenarios of the applicatio
 In addition to the former mentioned the document also includes the description of the testing enrivonment and information about issue tracking process and overall quality criteria. 
 
 This test plan also includes assumptions that are made about the application in the testing context.
-The assumptions help guide the verification and evaluation of the functionality, reliability and overalll usability of the e-commerce system. 
+The assumptions help guide the verification and evaluation of the functionality, reliability and overall usability of the e-commerce system. 
