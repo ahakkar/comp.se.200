@@ -66,19 +66,21 @@ An example of what the file could look like can be found from @example-coveralls
 
 == Reporting <reporting>
 
-_Instruct how and what things should be reported as the testing is ongoing and afterwards.
-E.g. Test progress? Results? Other test deliverables._
+This document is a snapshot, so it will be not be updated later as testing is ongoing.
+To consolidate information to a single source, so stakeholders don't need to browse between many tools and sites, we recommend using only GitHub for everything.
+Instead GitHub automation on each push to `main` will generate a JUnit XML, console output and coveralls test coverage.
 
-- this document is a snapshot
-- github automation on each push to main generates junit xml, console output and coveralls?
-- dedicated test_status.md where we manually document how much testing has been done to each file?
+A dedicated `test_status.md` file on the GitHub could be manually kept upt to date to indicate how much testing has been done to each file.
+It could be possible to add a small Coveralls badge to the `README.md`, which is a common strategy in many software projects.
+Interested stakeholders can check on the progress directly from the GitHub repository.
 
 == Defect tracking <defect-tracking>
 
-_Details about defect tracking, E.g. tool to be used, what information of defect life cycle we want to track, explanation of criticality and priority levels of bugs, bug templates._ 
-
-- issues found are manually raised as github issues, documenting the bug, and its severity?
-- perhaps bug reporting template to github, or to this document as an appendix?
+When issues are found during testing (and many will be found!), they will be manually raised as GitHub issues to the project repository.
+Each issue shall use a bug report template, which documents the bug, how to reproduce it, and the severity. 
+An example template can be found from Appendix B, but we will implement the final template to GitHub directly.
+Since the library we are testing is not in use, and it's use is only considered, every bug shall be recorded only in its severity, not priority.
+For this use severity labels such as `blocks-adoption` and `minor` should be sufficient.
 
 == Metrics and quality gates <metrics-quality>
 
