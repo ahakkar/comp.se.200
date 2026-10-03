@@ -92,7 +92,7 @@ For this use severity labels such as `blocks-adoption` and `minor` should be suf
 - All in-scope ten functions have been tested by the planned test cases
 - All planned tests have been executed, with no blocked or unexplainably skipped tests
 - All found bugs are documented as GitHub issues
-- Test coverage targets have been met met (100 % of functions, 80 % of statements, 70 % of branches)
+- Test coverage targets have been met (100 % of functions, 80 % of statements, 70 % of branches)
 - Results are summarized in test_status.md (pass/fail counts, open bugs by severity, known limitations)
-- Recommendation to adpot / wrap / don't adopt
+- Recommendation to adpot / wrap / don't adopt the utility library
 
