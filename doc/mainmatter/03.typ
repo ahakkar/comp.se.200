@@ -78,7 +78,7 @@ Interested stakeholders can check on the progress directly from the GitHub repos
 
 When issues are found during testing (and many will be found!), they will be manually raised as GitHub issues to the project repository.
 Each issue shall use a bug report template, which documents the bug, how to reproduce it, and the severity. 
-An example template can be found from Appendix B, but we will implement the final template to GitHub directly.
+An example template can be found from @github-issue-template, but we will implement the final template to GitHub directly.
 Since the library we are testing is not in use, and it's use is only considered, every bug shall be recorded only in its severity, not priority.
 For this use severity labels such as `blocks-adoption` and `minor` should be sufficient.
 
