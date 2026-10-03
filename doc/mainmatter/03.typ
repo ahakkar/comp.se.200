@@ -41,10 +41,6 @@ Bun can also create test coverage files in many formats, including lcov, which c
 Considering the recent rapid rise of AI generated code and exploits, reducing the attack surface by minimizing the amount of dependencies to zero seems to be a prudent choice.
 Bun has no dependencies itself and we don't need to install any packages to be able to test our software.
 
-For E2E tests Playwright is a common choice, which can be used to automate browser testing with many languages like JavaScript, Python, C\# and Java.
-Since the production environment of the project has not been defined, it is rather difficult to say with absolute certainty which tools should be chosen.
-We can only make a recommendation about the testing tools and testing environment.
-
 == Testing environment <testing-environment>
 
 For unit testing environment, we recommend *Bun*.
@@ -84,8 +80,19 @@ For this use severity labels such as `blocks-adoption` and `minor` should be suf
 
 == Metrics and quality gates <metrics-quality>
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum
+*Entry criteria*
+
+- The library builds and installs from the latest provided version
+- Bun test environment and test runner works
+- List of ten functions to be tested is known, scope is agreed
+- Bug reporting process is in place (GitHub issue template, labels)
+
+*Exit criteria*
+
+- All in-scope ten functions have been tested by the planned test cases
+- All planned tests have been executed, with no blocked or unexplainably skipped tests
+- All found bugs are documented as GitHub issues
+- Test coverage targets have been met met (100 % of functions, 80 % of statements, 70 % of branches)
+- Results are summarized in test_status.md (pass/fail counts, open bugs by severity, known limitations)
+- Recommendation to adpot / wrap / don't adopt
 

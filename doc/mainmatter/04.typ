@@ -33,12 +33,18 @@ Note also if you need to stub anything for their unit testing.
 
 == Other testing <other-testing>
 
+For E2E tests Playwright is a common choice, which can be used to automate browser testing with many languages like JavaScript, Python, C\# and Java.
+Since the production environment of the project has not been defined, it is rather difficult to say with absolute certainty which tools should be chosen.
+We can only make a recommendation about the testing tools and testing environment.
+
+*Placeholder text below:*
+
 What kind of other testing should be performed in the context of the e-commerce store, given what you know from the description and the e2e scenarios you created. 
 The depth of the testing? 
 What is important?
 What are potential risky areas? 
 Provide guidance for the testers.
 
-Even if the actual test implementation in the 2nd phase will be more limited, this section is expected to discuss testing beyond unit tests. 
+Even if the actual test implementation in the 2nd phase will be more limited, this section is expected to discuss testing beyond unit tests.
 
 == AI and testing <ai-testing>
