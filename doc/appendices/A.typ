@@ -13,23 +13,27 @@
 
 #import "../preamble.typ": *
 
-= Example attachment <example-attachment>
+= Coveralls GitHub Action <example-coveralls-github>
 
-The point of attachments is to allow an author of a
-scientific work to attach research-related objects, that
-would interrupt the natural flow of the main matter or
-deviate from its main points, to the work. For example,
-large tables, long derivations of mathematical formulae
-or detailed implementations of algorithms in a specific
-programming language are better placed in the attachments.
+A simple example .yaml definition which showcases what the Action could look like.
 
-In the main matter, it is better to present algorithmic
-descriptions in pseudo-code, as this allows the
-presentation to omit details related to the specific
-programming language being used, which makes the
-description more portable. In the case of mathematical
-theorems, the main matter presentation should contain at
-least the pre- and post-conditions of the theorem, but
-unless its proof is a main point of the work, it is better
-to put it into the attachments, and tell the reader which
-attachment it can be found from via a cross-reference.
+```
+name: Coverage
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - run: bun test --coverage --coverage-reporter=lcov
+      - uses: coverallsapp/github-action@v2
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          file: coverage/lcov.info
+```

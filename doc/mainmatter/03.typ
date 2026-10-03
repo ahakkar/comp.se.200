@@ -33,13 +33,13 @@ Both Deno and Bun are written with Rust, while Node.js is written with C++.
   [Node.js], [V8],    [C++],  [Yes], [Most complex],
 )
 
-Based on an investigation, of the three alternatives, Bun looks most promising.
+Based on an investigation of the three alternatives, Bun looks most suitable for the project's needs.
 It is the simplest to get started with, just run a single pre-compiled binary.
 It comes with a runtime, package manager, bundler, test runner and native TypeScript and JSX support.
-Bun can also create test coverage files in many formats, including lcov, which can be directly plugged into GitHub Coveralls CI Action.
+Bun can also create test coverage files in many formats, including lcov, which can be directly plugged into a GitHub Coveralls CI Action.
 
-Bun's test runner mimics Jest, while Node's built-in runner has its own node:assert style bundled.
-Jest and many other testing related tools are available for Node.js as separate packages.
+Considering the recent rapid rise of AI generated code and exploits, reducing the attack surface by minimizing the amount of dependencies to zero seems to be a prudent choice.
+Bun has no dependencies itself and we don't need to install any packages to be able to test our software.
 
 For E2E tests Playwright is a common choice, which can be used to automate browser testing with many languages like JavaScript, Python, C\# and Java.
 Since the production environment of the project has not been defined, it is rather difficult to say with absolute certainty which tools should be chosen.
@@ -47,10 +47,9 @@ We can only make a recommendation about the testing tools and testing environmen
 
 == Testing environment <testing-environment>
 
-For the simplicity of unit testing environment only, we recommend choosing *Bun*.
-Bun has no dependencies and requires no extra packages for testing. 
+For unit testing environment, we recommend *Bun*.
 If it does not work out based on limited amount of unit in phase one, we can switch to Node.js and Jest for phase two. 
-Bun's Jest-style tests are easily enough portable in that case.
+Bun's Jest-style tests should be easily portable in that case.
 
 Bun can be installed for example with these three methods @bun-install:
 - macOS & Linux: `curl -fsSL https://bun.com/install | bash`
@@ -61,6 +60,7 @@ After installation, the Bun binary can be used to run tests with `bun test`, wit
 Test coverage is built-in with `bun test --coverage`, and it can produce an lcov-file with `-coverage-reporter=lcov`.
 Coveralls accepts lcov, and the Coveralls GitHub Action can upload it from a GitHub Actions job.
 For GitHub Actions a `.yaml` file must be created which defines how the test Action works.
+An example of what the file could look like can be found from @example-coveralls-github.
 
 
 
