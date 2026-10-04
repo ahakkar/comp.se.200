@@ -1,79 +1,57 @@
 
 #import "@preview/scholarly-tauthesis:0.23.1" as tauthesis
 
+#pdf.attach(
+  "C.typ",
+  relationship: "source",
+  mime-type: "text/vnd.typst",
+  description: "The Typst source code for the cross-referencing test attachment B of this thesis.",
+)
+
 #import "../preamble.typ": *
 
-// This chapter title is very long so it would not fit into the page header.
-// We use this function to provide a long and short body for the heading.
+= Libary function prioritization matrix <lib-prio-matrix>
 
-#tauthesis.contextualHeading(
-  long: [
-    Test appendix with mathematics in its heading: #math.equation(
-      alt: "force = mass acceleration",
-      $force = mass acceleration$
-    ). Also some `code`.
-  ],
-  short: [Long heading tests with math and code],
+#let data = json("../data/prioMatrix.json")
+#let w = data.weights
+#let keys = data.factors
+#let n = keys.len()
+
+// missing key or null -> 0
+#let num(v) = if v == none { 0 } else { v }
+
+// Read data from json
+#let rows = (
+  data
+    .functions
+    .map(f => {
+      let scores = keys.map(k => num(f.at(k, default: none)))
+      let total = scores.zip(keys.map(k => w.at(k, default: 1))).map(((s, wt)) => s * wt).sum(default: 0)
+      (name: f.name, cat: f.category, scores: scores, total: total, notes: f.notes)
+    })
+    .sorted(key: r => -r.total)
 )
 
-This test appendix is here to test how the text sizes in
-the lists of figures and such behave.
-
-#figure(
-    image(
-        "../images/tau-logo-fin-eng.svg",
-        alt: "A test image with mathematics in its caption.",
-        width: 80%
-    ),
-    caption: [
-      A test figure with mathematics in the caption:
-      #math.equation(
-        alt: "integral_x f(x) dif x .",
-        $integral_{x} f(x) dif x thin .$
-      )],
-) <test-fig-math-in-caption>
-
-The text sizes should be sensible, and mathematics should
-also scale to the surrounding text size.
-
-== A level 2 heading with mathematics: #math.equation(
-  alt: "integral_x f(x) dif x",
-  $integral_{x} f(x) dif x$
+// Construct table from data based on json
+#table(
+  columns: (auto, 1fr, auto, ..(auto,) * n, auto),
+  align: (center, left, left, ..(center,) * (n + 1)),
+  inset: (x: 5pt, y: 4pt),
+  table.header(
+    [*\#*], [*Function*], [*Category*],
+    ..keys.map(k => table.cell(align: bottom + center)[
+      #rotate(-90deg, reflow: true)[*#k* (×#w.at(k, default: 1))]
+    ]),
+    [*Score*],
+  ),
+  ..rows
+    .enumerate()
+    .map(((i, r)) => (
+      str(i + 1),
+      raw(r.name),
+      r.cat,
+      ..r.scores.map(s => table.cell(fill: luma(calc.max(0, 255 - 30 * s)))[#s]),
+      strong(str(r.total)),
+    ))
+    .flatten(),
 )
-
-#lorem(30)
-
-=== A level 3 heading with mathematics: #math.equation(
-  alt: "integral_x f(x) dif x",
-  $integral_{x} f(x) dif x$
-)
-
-#lorem(30)
-
-== Another level 2 heading with mathematics: #math.equation(
-  alt: "nabla dot vector(J) = 0",
-  $nabla dot vector(J) = 0$
-) `more code`
-
-#lorem(30)
-
-=== Another level 3 heading with mathematics: #box(
-  math.equation(
-    alt: "nabla dot vector(J) = 0",
-    $nabla dot vector(J) = 0$
-  )
-)
-
-#lorem(30)
-
-== A heading with `code`
-
-#lorem(30)
-
-=== A heading with `more code`
-
-#lorem(30)
-
-=== A heading with `even more code`
-
-#lorem(30)

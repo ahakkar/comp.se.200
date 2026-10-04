@@ -52,10 +52,16 @@ This scenario contains the functionality for tracking product availability and m
 
 == Testing scope <testing-scope>
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum
+The libary functions are prioritized based on:
++ Criticality: Based on E2E scenarios above, how business critical the functions could be
++ Breadth: How many times it is likely the function is going to be used
++ Complexity: Cyclomatic complexity calculated with python's `lizard` package
++ Edge: Code's type coercion, mutation, NaN/null/undefined handling, floating point, locale, timezone dependence etc.
+
+Each category is rated from 0 to 5 manually by inspecting code, expect code complexity.
+Ten (10) highest scoring functions were selected for further testing.
+
+_Any other testing scope or responsibility related information_
 
 == Testing related assumptions <testing-assumptions>
 

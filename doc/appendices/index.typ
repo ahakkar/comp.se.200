@@ -11,7 +11,8 @@
 #let appendixFiles = (
   "A.typ",
   "B.typ",
-)
+  "C.typ",
+  )
 
 
 
