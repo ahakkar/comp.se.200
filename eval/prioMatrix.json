@@ -14,7 +14,7 @@
   "functions": [
     {
       "name": "add.js",
-      "category": "",
+      "category": "Math",
       "criticality": null,
       "breadth": null,
       "complexity": 1,
@@ -23,7 +23,7 @@
     },
     {
       "name": "at.js",
-      "category": "",
+      "category": "Arrays",
       "criticality": null,
       "breadth": null,
       "complexity": 1,
@@ -32,7 +32,7 @@
     },
     {
       "name": "camelCase.js",
-      "category": "",
+      "category": "Strings",
       "criticality": null,
       "breadth": null,
       "complexity": 1,
@@ -41,7 +41,7 @@
     },
     {
       "name": "capitalize.js",
-      "category": "",
+      "category": "Strings",
       "criticality": null,
       "breadth": null,
       "complexity": 1,
@@ -50,7 +50,7 @@
     },
     {
       "name": "castArray.js",
-      "category": "",
+      "category": "Arrays",
       "criticality": null,
       "breadth": null,
       "complexity": 1,
@@ -59,7 +59,7 @@
     },
     {
       "name": "ceil.js",
-      "category": "",
+      "category": "Math",
       "criticality": null,
       "breadth": null,
       "complexity": null,
@@ -68,7 +68,7 @@
     },
     {
       "name": "chunk.js",
-      "category": "",
+      "category": "Arrays",
       "criticality": null,
       "breadth": null,
       "complexity": 2,
@@ -77,7 +77,7 @@
     },
     {
       "name": "clamp.js",
-      "category": "",
+      "category": "Math",
       "criticality": null,
       "breadth": null,
       "complexity": 3,
@@ -86,7 +86,7 @@
     },
     {
       "name": "compact.js",
-      "category": "",
+      "category": "Arrays",
       "criticality": null,
       "breadth": null,
       "complexity": 2,
@@ -95,7 +95,7 @@
     },
     {
       "name": "countBy.js",
-      "category": "",
+      "category": "Collections",
       "criticality": null,
       "breadth": null,
       "complexity": 1,
@@ -104,7 +104,7 @@
     },
     {
       "name": "defaultTo.js",
-      "category": "",
+      "category": "Defaults",
       "criticality": null,
       "breadth": null,
       "complexity": 1,
@@ -113,7 +113,7 @@
     },
     {
       "name": "defaultToAny.js",
-      "category": "",
+      "category": "Defaults",
       "criticality": null,
       "breadth": null,
       "complexity": 1,
@@ -122,7 +122,7 @@
     },
     {
       "name": "difference.js",
-      "category": "",
+      "category": "Arrays",
       "criticality": null,
       "breadth": null,
       "complexity": 1,
@@ -131,7 +131,7 @@
     },
     {
       "name": "divide.js",
-      "category": "",
+      "category": "Math",
       "criticality": null,
       "breadth": null,
       "complexity": 1,
@@ -140,7 +140,7 @@
     },
     {
       "name": "drop.js",
-      "category": "",
+      "category": "Arrays",
       "criticality": null,
       "breadth": null,
       "complexity": 2,
@@ -149,7 +149,7 @@
     },
     {
       "name": "endsWith.js",
-      "category": "",
+      "category": "Strings",
       "criticality": null,
       "breadth": null,
       "complexity": 3,
@@ -158,7 +158,7 @@
     },
     {
       "name": "eq.js",
-      "category": "",
+      "category": "Comparison",
       "criticality": null,
       "breadth": null,
       "complexity": 2,
@@ -167,7 +167,7 @@
     },
     {
       "name": "every.js",
-      "category": "",
+      "category": "Collections",
       "criticality": null,
       "breadth": null,
       "complexity": 2,
@@ -176,7 +176,7 @@
     },
     {
       "name": "filter.js",
-      "category": "",
+      "category": "Collections",
       "criticality": null,
       "breadth": null,
       "complexity": 2,
@@ -185,7 +185,7 @@
     },
     {
       "name": "get.js",
-      "category": "",
+      "category": "Objects",
       "criticality": null,
       "breadth": null,
       "complexity": 2,
@@ -194,7 +194,7 @@
     },
     {
       "name": "isArguments.js",
-      "category": "",
+      "category": "Type checking",
       "criticality": null,
       "breadth": null,
       "complexity": 1,
@@ -203,7 +203,7 @@
     },
     {
       "name": "isArrayLike.js",
-      "category": "",
+      "category": "Type checking",
       "criticality": null,
       "breadth": null,
       "complexity": 2,
@@ -212,7 +212,7 @@
     },
     {
       "name": "isArrayLikeObject.js",
-      "category": "",
+      "category": "Type checking",
       "criticality": null,
       "breadth": null,
       "complexity": 1,
@@ -221,7 +221,7 @@
     },
     {
       "name": "isBoolean.js",
-      "category": "",
+      "category": "Type checking",
       "criticality": null,
       "breadth": null,
       "complexity": 2,
@@ -230,7 +230,7 @@
     },
     {
       "name": "isBuffer.js",
-      "category": "",
+      "category": "Type checking",
       "criticality": null,
       "breadth": null,
       "complexity": 1,
@@ -239,7 +239,7 @@
     },
     {
       "name": "isDate.js",
-      "category": "",
+      "category": "Type checking",
       "criticality": null,
       "breadth": null,
       "complexity": 1,
@@ -248,7 +248,7 @@
     },
     {
       "name": "isEmpty.js",
-      "category": "",
+      "category": "Objects",
       "criticality": null,
       "breadth": null,
       "complexity": 4,
@@ -257,7 +257,7 @@
     },
     {
       "name": "isLength.js",
-      "category": "",
+      "category": "Type checking",
       "criticality": null,
       "breadth": null,
       "complexity": 2,
@@ -266,7 +266,7 @@
     },
     {
       "name": "isObject.js",
-      "category": "",
+      "category": "Type checking",
       "criticality": null,
       "breadth": null,
       "complexity": 2,
@@ -275,7 +275,7 @@
     },
     {
       "name": "isObjectLike.js",
-      "category": "",
+      "category": "Type checking",
       "criticality": null,
       "breadth": null,
       "complexity": 1,
@@ -284,7 +284,7 @@
     },
     {
       "name": "isSymbol.js",
-      "category": "",
+      "category": "Type checking",
       "criticality": null,
       "breadth": null,
       "complexity": 2,
@@ -293,7 +293,7 @@
     },
     {
       "name": "isTypedArray.js",
-      "category": "",
+      "category": "Type checking",
       "criticality": null,
       "breadth": null,
       "complexity": 1,
@@ -302,7 +302,7 @@
     },
     {
       "name": "keys.js",
-      "category": "",
+      "category": "Objects",
       "criticality": null,
       "breadth": null,
       "complexity": 1,
@@ -311,7 +311,7 @@
     },
     {
       "name": "map.js",
-      "category": "",
+      "category": "Collections",
       "criticality": null,
       "breadth": null,
       "complexity": 2,
@@ -320,7 +320,7 @@
     },
     {
       "name": "memoize.js",
-      "category": "",
+      "category": "Performance",
       "criticality": null,
       "breadth": null,
       "complexity": 2,
@@ -329,7 +329,7 @@
     },
     {
       "name": "reduce.js",
-      "category": "",
+      "category": "Collections",
       "criticality": null,
       "breadth": null,
       "complexity": 1,
@@ -338,7 +338,7 @@
     },
     {
       "name": "slice.js",
-      "category": "",
+      "category": "Arrays",
       "criticality": null,
       "breadth": null,
       "complexity": 3,
@@ -347,7 +347,7 @@
     },
     {
       "name": "toFinite.js",
-      "category": "",
+      "category": "Number conversion",
       "criticality": null,
       "breadth": null,
       "complexity": 3,
@@ -356,7 +356,7 @@
     },
     {
       "name": "toInteger.js",
-      "category": "",
+      "category": "Number conversion",
       "criticality": null,
       "breadth": null,
       "complexity": 1,
@@ -365,7 +365,7 @@
     },
     {
       "name": "toNumber.js",
-      "category": "",
+      "category": "Number conversion",
       "criticality": null,
       "breadth": null,
       "complexity": 4,
@@ -374,7 +374,7 @@
     },
     {
       "name": "toString.js",
-      "category": "",
+      "category": "Strings",
       "criticality": null,
       "breadth": null,
       "complexity": 3,
@@ -383,7 +383,7 @@
     },
     {
       "name": "upperFirst.js",
-      "category": "",
+      "category": "Strings",
       "criticality": null,
       "breadth": null,
       "complexity": null,
@@ -392,7 +392,7 @@
     },
     {
       "name": "words.js",
-      "category": "",
+      "category": "Strings",
       "criticality": null,
       "breadth": null,
       "complexity": 2,
