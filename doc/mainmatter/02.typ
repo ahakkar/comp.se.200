@@ -59,9 +59,10 @@ Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deseru
 
 == Testing related assumptions <testing-assumptions>
 
-Oletetaan käyttäjän internet-yhteyden olevan riittävä 
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum
+There are assumptions that are made considering the testing and they are following:
+- Network connectivity is available during the usage. Currently network outage is outside of the testing scope
+- Third-party services such as the payment services are available and functioning normally
+- A viable test data exists and can be modified freely during testing. Test data should be sufficiently similar to an actual production data
+- Tests have necessary access to different user profiles (user/producer)
+- The utility library source code is available for the unit tests
+- The e-commerce store provides needed documentation for the testers. The expected behavior of the system should be determinable with the documents
