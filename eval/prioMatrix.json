@@ -1,0 +1,403 @@
+{
+  "factors": [
+    "criticality",
+    "breadth",
+    "complexity",
+    "edge"
+  ],
+  "weights": {
+    "criticality": 3,
+    "breadth": 2,
+    "complexity": 1,
+    "edge": 3
+  },
+  "functions": [
+    {
+      "name": "add",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "at",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "camelCase",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "capitalize",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "castArray",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "ceil",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "chunk",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "clamp",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "compact",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "countBy",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "defaultTo",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "defaultToAny",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "difference",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "divide",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "drop",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "endsWith",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "eq",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "every",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "filter",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "get",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "isArguments",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "isArrayLike",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "isArrayLikeObject",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "isBoolean",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "isBuffer",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "isDate",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "isEmpty",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "isLength",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "isObject",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "isObjectLike",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "isSymbol",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "isTypedArray",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "keys",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "map",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "memoize",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "reduce",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "slice",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "toFinite",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "toInteger",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "toNumber",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "toString",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "upperFirst",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    },
+    {
+      "name": "words",
+      "category": "",
+      "criticality": null,
+      "breadth": null,
+      "complexity": null,
+      "edge": null,
+      "notes": ""
+    }
+  ]
+}
