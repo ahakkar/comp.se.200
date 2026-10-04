@@ -53,12 +53,12 @@ This scenario contains the functionality for tracking product availability and m
 == Testing scope <testing-scope>
 
 The libary functions are prioritized based on:
-+ Criticality: Based on E2E scenarios above, how business critical the functions could be
++ Criticality: Based on E2E scenarios above, how business critical the function could be
 + Breadth: How many times it is likely the function is going to be used
 + Complexity: Cyclomatic complexity calculated with python's `lizard` package
 + Edge: Code's type coercion, mutation, NaN/null/undefined handling, floating point, locale, timezone dependence etc.
 
-Each category is rated from 0 to 5 manually by inspecting code, expect code complexity.
+Each category is rated from 0 to 5 manually by inspecting code, except code complexity.
 Ten (10) highest scoring functions were selected for further testing.
 
 _Any other testing scope or responsibility related information_
