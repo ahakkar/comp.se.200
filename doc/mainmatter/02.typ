@@ -25,28 +25,28 @@ outcome is attained. The last scenario contains an unsuccessful action for a cus
 1. Customer searches for and purchases a product: Customer searches for a food product -> filters the results -> selects a product from the results- > adds it into the shopping cart ->  checks that the cart and total price are correct -> proceeds to the checkout -> completed the payment through the third-party payment service.
 This is an important scenario as it covers very basic functionalities such as search, filtering, product data, usage of shopping cart, price calculation and checkout.
 #figure(
-  image("../images/scenario_1_sequence.jpg", width: 80%),
+  image("../images/scenario_1_sequence.png", width: 80%),
   caption: [1st scenario sequence diagram]
 )
 
 2. Customer modifies the shopping cart before checkout: A customer searches for several products -> adds multiple products to the cart -> user changes and/or removes an item -> adds another item -> user verifies that the cart content and the total price are up to date and correct -> user proceeds to checkout.
 This case is more about the shopping cart functionality and adds coverage for adding/removing products and seeing how it affects the recalculation of totals (price/quantity). This also has a potential boundary being an empty cart.
 #figure(
-  image("../images/scenario_2_sequence.jpg", width: 55%),
+  image("../images/scenario_2_sequence.png", width: 55%),
   caption: [2st scenario sequence diagram]
 )
 
 3. Producer adds a new product: Producer of a product logs into the producer view -> enters a product information with mandatory fields -> submits the product -> e-commerce store validates the mandatory fields and the input format -> product is added -> the new product can be found and purchased in the e-commerce store.
 This scenario is being useful as it is doing the product validation and validating mandatory input fields and possible type checking for price etc. Obviously it also covers the case of a producer adding a new product into the store.
 #figure(
-  image("../images/scenario_3_sequence.jpg", width: 70%),
+  image("../images/scenario_3_sequence.png", width: 70%),
   caption: [3st scenario sequence diagram]
 )
 
 4. Customer attempts to add a product that was already reserved by another customer(low quantity): A customer searches for a product which is still available -> before the customer adds the product to the shopping cart, another user adds the same product causing the product to become unavailable for the first customer -> first customer attempts to add the product to their cart -> the system checks the current availability and prevents the product from being added. The customer is informed that the product is no longer available.
 This scenario contains the functionality for tracking product availability and making sure that a product cannot be added to the shopping cart if it is no longer available. Search and adding to the cart both need to validate the availability as the situation might have changed after the product was initially displayed to the user. In addition, the scenario checks the system behavior when two different users are attempting to obtain the same limited product at the approximate same time.
 #figure(
-  image("../images/scenario_4_sequence.jpg", width: 80%),
+  image("../images/scenario_4_sequence.png", width: 80%),
   caption: [4th scenario sequence diagram]
 )
 
