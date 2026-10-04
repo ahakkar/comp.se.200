@@ -1,3 +1,8 @@
+"""
+Creates a data json from the input folder's .js file names with the 
+specified values
+"""
+
 import json
 import pathlib
 from pathlib import Path
@@ -56,7 +61,7 @@ def save_json(files: list[Path]):
     existing = {f["name"] for f in data["functions"]}
 
     for file in files:
-        name = file.stem
+        name = file.name
         if name not in existing:
             data["functions"].append(
                 {"name": name, "category": "", **{k: None for k in FACTORS}, "notes": ""}
