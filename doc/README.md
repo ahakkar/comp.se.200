@@ -2,7 +2,11 @@
 
 Document built with [Typst](https://typst.app) and the [`scholarly-tauthesis`](https://typst.app/universe/package/scholarly-tauthesis) template.
 
-## Install Typst CLI
+## Install Typst CLI, or alternatively use VSCode Tinymist extension:
+
+**VSCode**:
+
+Get the `Tinymist Typst` extension from the extension marketplace. When using the extension you don't need to install Typst separately.
 
 **Windows** (PowerShell):
 
@@ -54,4 +58,12 @@ If the PDF shows font warnings and you want to use the fonts, install the missin
 
 ```sh
 typst compile main.typ --font-path ./fonts
+```
+
+## Problem Q&A
+
+If typst complains about missing labels which are defined in bibliography.bib:
+- Open main.typ and in VSCode as the active document, and run command:
+```sh
+Typst: Pin the Main File to the Currently Open Document
 ```

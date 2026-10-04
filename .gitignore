@@ -1,2 +1,3 @@
 # ignore preview file export final doc with new name
 doc/main.pdf
+target/
