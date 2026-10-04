@@ -10,7 +10,7 @@
 
 #import "../preamble.typ": *
 
-= Libary function prioritization matrix <lib-prio-matrix>
+= Library function prioritization matrix <lib-prio-matrix>
 
 #let data = json("../data/prioMatrix.json")
 #let w = data.weights
