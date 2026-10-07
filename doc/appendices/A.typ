@@ -15,8 +15,8 @@
 
 = Coveralls GitHub Action <example-coveralls-github>
 
-A simple example .yaml definition which showcases what the Action could look like.
-Action syntax reference: https://github.com/marketplace/actions/coveralls-github-action
+A simple example .yaml definition which showcases what the Coveralls GitHub Action definition file @coveralls-github-action could look like.
+
 
 ```
 name: Coverage

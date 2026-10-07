@@ -12,10 +12,7 @@
 
 = GitHub Issue template <github-issue-template>
 
-The template is applied by GitHub to each new Issue created automatically.
-Issues without a template can't be created.
-Template syntax reference:
-https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-issue-forms
+The template is applied by GitHub @github-issue-template-help to each new Issue created automatically.
 
 ```
 ---
