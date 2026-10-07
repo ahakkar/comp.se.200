@@ -59,7 +59,13 @@ The libary functions are prioritized based on:
 + Edge: Code's type coercion, mutation, NaN/null/undefined handling, floating point, locale, timezone dependence etc.
 
 Each category is rated from 0 to 5 manually by inspecting code, except code complexity.
+The full table can be found at @lib-prio-matrix.
 Ten (10) highest scoring functions were selected for further testing.
+To avoid focusing testing just on a few categories of functions, we picked top two scoring functions from each distinct category. 
+
+We recommend the following functions to be chosen for further testing: 
+- `filter, toNumber, isEmpty, reduce, toString`
+- `get, toInteger, slice, difference, memoize`
 
 _Any other testing scope or responsibility related information_
 

@@ -15,11 +15,11 @@
     {
       "name": "add.js",
       "category": "Math",
-      "criticality": null,
-      "breadth": null,
+      "criticality": 4,
+      "breadth": 5,
       "complexity": 1,
-      "edge": null,
-      "notes": ""
+      "edge": 3,
+      "notes": "Function is evaluated on its minimal public behaviour"
     },
     {
       "name": "at.js",
@@ -33,11 +33,11 @@
     {
       "name": "camelCase.js",
       "category": "Strings",
-      "criticality": null,
-      "breadth": null,
+      "criticality": 2,
+      "breadth": 1,
       "complexity": 1,
-      "edge": null,
-      "notes": ""
+      "edge": 5,
+      "notes": "Includes many other funcs which include more funcs which..\nAlso reduce accumulate starts with ' ' so every string has a space before them in result"
     },
     {
       "name": "capitalize.js",
@@ -51,11 +51,11 @@
     {
       "name": "castArray.js",
       "category": "Arrays",
-      "criticality": null,
-      "breadth": null,
+      "criticality": 2,
+      "breadth": 3,
       "complexity": 1,
-      "edge": null,
-      "notes": ""
+      "edge": 4,
+      "notes": "castArray() returns [undefined], not []"
     },
     {
       "name": "ceil.js",
@@ -78,19 +78,19 @@
     {
       "name": "clamp.js",
       "category": "Math",
-      "criticality": null,
-      "breadth": null,
+      "criticality": 4,
+      "breadth": 3,
       "complexity": 3,
-      "edge": null,
-      "notes": ""
+      "edge": 3,
+      "notes": "Collapses everything to the lower value"
     },
     {
       "name": "compact.js",
       "category": "Arrays",
-      "criticality": null,
-      "breadth": null,
+      "criticality": 3,
+      "breadth": 3,
       "complexity": 2,
-      "edge": null,
+      "edge": 4,
       "notes": ""
     },
     {
@@ -105,11 +105,11 @@
     {
       "name": "defaultTo.js",
       "category": "Defaults",
-      "criticality": null,
-      "breadth": null,
+      "criticality": 3,
+      "breadth": 4,
       "complexity": 1,
-      "edge": null,
-      "notes": ""
+      "edge": 4,
+      "notes": "value == null is same as value == undefined, but the func would need to check for NaN separately since value == NaN doesn't work"
     },
     {
       "name": "defaultToAny.js",
@@ -123,11 +123,11 @@
     {
       "name": "difference.js",
       "category": "Arrays",
-      "criticality": null,
-      "breadth": null,
+      "criticality": 4,
+      "breadth": 3,
       "complexity": 1,
-      "edge": null,
-      "notes": ""
+      "edge": 5,
+      "notes": "Calls many other functions, lots of potential bug cases"
     },
     {
       "name": "divide.js",
@@ -159,11 +159,11 @@
     {
       "name": "eq.js",
       "category": "Comparison",
-      "criticality": null,
-      "breadth": null,
+      "criticality": 3,
+      "breadth": 3,
       "complexity": 2,
-      "edge": null,
-      "notes": ""
+      "edge": 5,
+      "notes": "Does loose comparison with == so ie 1 and '1' return true. == Does object to primitive conversion to objects https://javascript.info/object-toprimitive which calls ie. object's toString so some random object with toString value of '5' can be loosely equal to 5, even when the object can contain alls kinds of things."
     },
     {
       "name": "every.js",
@@ -177,11 +177,11 @@
     {
       "name": "filter.js",
       "category": "Collections",
-      "criticality": null,
-      "breadth": null,
+      "criticality": 5,
+      "breadth": 5,
       "complexity": 2,
-      "edge": null,
-      "notes": ""
+      "edge": 5,
+      "notes": "Many inputs will return [[]] due to incorrect result initialization, should probably be []. Many other potential bugs."
     },
     {
       "name": "get.js",
@@ -195,19 +195,19 @@
     {
       "name": "isArguments.js",
       "category": "Type checking",
-      "criticality": null,
-      "breadth": null,
+      "criticality": 1,
+      "breadth": 3,
       "complexity": 1,
-      "edge": null,
-      "notes": ""
+      "edge": 2,
+      "notes": "Symbol.toStringTag?"
     },
     {
       "name": "isArrayLike.js",
       "category": "Type checking",
-      "criticality": null,
-      "breadth": null,
+      "criticality": 3,
+      "breadth": 5,
       "complexity": 2,
-      "edge": null,
+      "edge": 3,
       "notes": ""
     },
     {
@@ -231,11 +231,11 @@
     {
       "name": "isBuffer.js",
       "category": "Type checking",
-      "criticality": null,
-      "breadth": null,
+      "criticality": 1,
+      "breadth": 1,
       "complexity": 1,
-      "edge": null,
-      "notes": ""
+      "edge": 4,
+      "notes": "Might give wrong results depending on runtime env (ESM vs CommonJS etc..)?"
     },
     {
       "name": "isDate.js",
@@ -249,19 +249,19 @@
     {
       "name": "isEmpty.js",
       "category": "Objects",
-      "criticality": null,
-      "breadth": null,
+      "criticality": 4,
+      "breadth": 4,
       "complexity": 4,
-      "edge": null,
-      "notes": ""
+      "edge": 5,
+      "notes": "😵‍💫"
     },
     {
       "name": "isLength.js",
       "category": "Type checking",
-      "criticality": null,
-      "breadth": null,
+      "criticality": 3,
+      "breadth": 4,
       "complexity": 2,
-      "edge": null,
+      "edge": 4,
       "notes": ""
     },
     {
@@ -276,19 +276,19 @@
     {
       "name": "isObjectLike.js",
       "category": "Type checking",
-      "criticality": null,
-      "breadth": null,
+      "criticality": 3,
+      "breadth": 4,
       "complexity": 1,
-      "edge": null,
+      "edge": 2,
       "notes": ""
     },
     {
       "name": "isSymbol.js",
       "category": "Type checking",
-      "criticality": null,
-      "breadth": null,
+      "criticality": 1,
+      "breadth": 4,
       "complexity": 2,
-      "edge": null,
+      "edge": 2,
       "notes": ""
     },
     {
@@ -303,10 +303,10 @@
     {
       "name": "keys.js",
       "category": "Objects",
-      "criticality": null,
-      "breadth": null,
+      "criticality": 2,
+      "breadth": 5,
       "complexity": 1,
-      "edge": null,
+      "edge": 3,
       "notes": ""
     },
     {
@@ -321,11 +321,11 @@
     {
       "name": "memoize.js",
       "category": "Performance",
-      "criticality": null,
-      "breadth": null,
+      "criticality": 4,
+      "breadth": 2,
       "complexity": 2,
-      "edge": null,
-      "notes": ""
+      "edge": 5,
+      "notes": "Probably tons of ways to introduce fun bugs?"
     },
     {
       "name": "reduce.js",
@@ -339,11 +339,11 @@
     {
       "name": "slice.js",
       "category": "Arrays",
-      "criticality": null,
-      "breadth": null,
+      "criticality": 3,
+      "breadth": 4,
       "complexity": 3,
-      "edge": null,
-      "notes": ""
+      "edge": 5,
+      "notes": "too many to note"
     },
     {
       "name": "toFinite.js",
@@ -357,10 +357,10 @@
     {
       "name": "toInteger.js",
       "category": "Number conversion",
-      "criticality": null,
-      "breadth": null,
+      "criticality": 4,
+      "breadth": 4,
       "complexity": 1,
-      "edge": null,
+      "edge": 5,
       "notes": ""
     },
     {
@@ -375,19 +375,19 @@
     {
       "name": "toString.js",
       "category": "Strings",
-      "criticality": null,
-      "breadth": null,
+      "criticality": 4,
+      "breadth": 4,
       "complexity": 3,
-      "edge": null,
+      "edge": 5,
       "notes": ""
     },
     {
       "name": "upperFirst.js",
       "category": "Strings",
-      "criticality": null,
-      "breadth": null,
-      "complexity": null,
-      "edge": null,
+      "criticality": 2,
+      "breadth": 2,
+      "complexity": 0,
+      "edge": 4,
       "notes": "not implemented, uses .internal/createCaseFirst()"
     },
     {

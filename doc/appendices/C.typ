@@ -50,7 +50,7 @@
       str(i + 1),
       raw(r.name),
       r.cat,
-      ..r.scores.map(s => table.cell(fill: luma(calc.max(0, 255 - 30 * s)))[#s]),
+      ..r.scores.map(s => [#s]),
       strong(str(r.total)),
     ))
     .flatten(),
