@@ -94,5 +94,5 @@ For this use severity labels such as `blocks-adoption` and `minor` should be suf
 - All found bugs are documented as GitHub issues
 - Test coverage targets have been met (100 % of functions, 80 % of statements, 70 % of branches)
 - Results are summarized in test_status.md (pass/fail counts, open bugs by severity, known limitations)
-- Recommendation to adpot / wrap / don't adopt the utility library
+- Recommendation to adopt / wrap / don't adopt the utility library
 
