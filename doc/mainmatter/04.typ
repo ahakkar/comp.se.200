@@ -36,13 +36,17 @@ Note also if you need to stub anything for their unit testing.
 For E2E tests Playwright is a common choice, which can be used to automate browser testing with many languages like JavaScript, Python, C\# and Java.
 Since the production environment of the project has not been defined, it is rather difficult to say with absolute certainty which tools should be chosen.
 We can only make a recommendation about the testing tools and testing environment.
+
 However as an addition to unit tests other testing activities should be considered and probably used when it comes to the e-commerce application. The other planned testing activities would be:
 - Integration testing
 - Security testing
 - Performance and load testing
 - Usability testing
 - Acceptance testing
+"Addition information about these testing approaches can be found in Appendix XX"
 (laitetaanko näistä appendixiin linkki johonkin wikiin, esim https://en.wikipedia.org/wiki/Integration_testing ? Ei ole välttämätön mutta silloin tässä ei tarvitsis niitä avata)
+
+In addition, it should be considered that the highest-risk areas of the application are likely to be the shopping cart functionality, checkout process, user authentication and all operations related to payment. Failures in the these areas are highly likely to negatively the affect customer experience. Therefore, testing in general should have high priority for these features. Both individual test cases and end-to-end customer journey testing should be applied to ensure the correct functionality.
 
 *Placeholder text below:*
 
