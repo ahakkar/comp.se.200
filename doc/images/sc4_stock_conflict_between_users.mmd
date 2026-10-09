@@ -1,0 +1,20 @@
+%% Can be edited at https://mermaid.live
+sequenceDiagram
+    actor A as User A
+    participant FE as Front-end
+    participant BE as Back-end
+    actor B as User B
+
+    A->>+FE: view product X
+    FE->>+BE: request
+    BE-->>-FE: available
+    FE-->>-A: available
+
+    B->>+BE: add to cart product X
+    BE-->>-B: reserve
+
+    A->>+FE: add product X
+    FE->>+BE: request
+    Note right of BE: Checks stock again
+    BE-->>-FE: rejected
+    FE-->>-A: unavailable

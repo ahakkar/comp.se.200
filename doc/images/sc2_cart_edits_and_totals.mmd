@@ -1,0 +1,36 @@
+%% Can be edited at https://mermaid.live
+
+sequenceDiagram
+    actor U as User
+    participant FE as Front-end
+    participant BE as Back-end
+
+    U->>+FE: search
+    FE->>+BE: request
+    BE-->>-FE: products
+    FE-->>-U: results
+
+    U->>+FE: add cart
+    FE->>+BE: request
+    BE-->>-FE: confirmed
+    FE-->>-U: updated cart
+
+    U->>+FE: add cart
+    FE->>+BE: request
+    BE-->>-FE: confirmed
+    FE-->>-U: updated cart
+
+    U->>+FE: remove item
+    FE->>+BE: request
+    BE-->>-FE: confirmed
+    FE-->>-U: updated cart
+
+    U->>+FE: add cart
+    FE->>+BE: request
+    BE-->>-FE: confirmed
+    FE-->>-U: updated cart
+
+    U->>+FE: view cart
+    FE->>+BE: request
+    BE-->>-FE: cart totals
+    FE-->>-U: cart totals

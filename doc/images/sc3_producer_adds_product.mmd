@@ -1,0 +1,22 @@
+%% Can be edited at https://mermaid.live
+
+sequenceDiagram
+    actor P as User (producer)
+    participant FE as Front-end
+    participant BE as Back-end
+
+    P->>+FE: add new product
+    FE->>+BE: request
+    BE-->>-FE: confirmed
+    FE-->>-P: product entry form
+
+    P->>+FE: submit product info
+    FE->>+BE: request and validate
+    Note right of BE: check mandatory fields<br/>check input format<br/>check price format<br/>check optional fields
+    BE-->>-FE: confirmed
+    FE-->>-P: product added
+
+    P->>+FE: refresh / search new product
+    FE->>+BE: request
+    BE-->>-FE: confirmed
+    FE-->>-P: product visible

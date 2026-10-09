@@ -1,0 +1,24 @@
+%% Can be edited at https://mermaid.live
+
+sequenceDiagram
+    actor U as User
+    participant FE as Front-end
+    participant BE as Back-end
+    participant PS as Payment service
+
+    U->>+FE: search
+    FE->>+BE: request
+    BE-->>-FE: products
+    FE-->>-U: results
+
+    U->>+FE: add cart
+    FE->>+BE: request
+    BE-->>-FE: confirmed
+    FE-->>-U: cart
+
+    U->>+FE: checkout
+    FE->>+BE: checkout request
+    BE->>+PS: payment request
+    PS-->>-BE: payment
+    BE-->>-FE: payment result
+    FE-->>-U: confirmation
