@@ -21,17 +21,21 @@ Some of the most popular choices to run JavaScript locally are Node.Js, Bun and 
 They all achieve roughly the same goals with different technical solutions.
 Both Deno and Bun are written with Rust, while Node.js is written with C++. 
 
-#table(
-  columns: (auto, auto, auto, auto, auto),
-  inset: 10pt,
-  align: horizon,
-  table.header(
-    [*JSRE*], [*Engine*], [*Language*], [*Node.js compat*], [*Complexity*],
+#figure(
+  table(
+    columns: (auto, auto, auto, auto, auto),
+    inset: 10pt,
+    align: horizon,
+    table.header(
+      [*JSRE*], [*Engine*], [*Language*], [*Node.js compat*], [*Complexity*],
+    ),
+    [Bun],     [WebKit],[Rust], [Yes], [Simplest],
+    [Deno],    [V8],    [Rust], [No],  [Average],
+    [Node.js], [V8],    [C++],  [Yes], [Most complex],
   ),
-  [Bun],     [WebKit],[Rust], [Yes], [Simplest],
-  [Deno],    [V8],    [Rust], [No],  [Average],
-  [Node.js], [V8],    [C++],  [Yes], [Most complex],
-)
+  caption: [JSRE comparison],
+) <tbl-get>
+
 
 Based on an investigation of the three alternatives, Bun looks most suitable for the project's needs.
 It is the simplest to get started with, just run a single pre-compiled binary.

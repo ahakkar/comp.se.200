@@ -28,6 +28,23 @@
 
 == Detailed unit test example <detailed-unit-test-example>
 
+#figure(
+  table(
+    columns: (auto, auto, auto, auto, auto),
+    inset: 10pt,
+    align: left,
+    table.header(
+      [*ID*], [*Test case*], [*Purpose*], [*Input*], [*Expected*],
+    ),
+    [T1], [Strings], [Happy path], [`'this is a string'`], [`'this is a string'`],
+    [T2], [Numbers], [Converts numbers to string], [`-0`], [`'-0'`],
+    [T3], [Null], [`null` handling], [`null`], [`''`],
+    [T4], [Arrays], [Array flattening], [`\[1, 2, 3\]`], [`'1,2,3'`],
+    [T5], [Symbols], [Symbol handling], [`Symbol('foo')`], [`'Symbol('foo')'`],
+  ),
+  caption: [Unit tests for toString.js],
+) <tbl-get>
+
 Provide detailed unit tests for two of the selected utility library functions. 
 
 Design comprehensive set of unit tests for at least two of the utility library functions.
