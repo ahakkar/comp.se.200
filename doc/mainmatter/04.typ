@@ -33,6 +33,7 @@
     columns: (auto, auto, auto, auto, auto),
     inset: 10pt,
     align: left,
+    fill: (x, y) => if y == 0 { green.lighten(60%) },
     table.header(
       [*ID*], [*Test case*], [*Purpose*], [*Input*], [*Expected*],
     ),
@@ -50,6 +51,7 @@
     columns: (auto, auto, auto, auto, auto),
     inset: 10pt,
     align: left,
+    fill: (x, y) => if y == 0 { green.lighten(60%) },
     table.header(
       [*ID*], [*Test case*], [*Purpose*], [*Input*], [*Expected*],
     ),

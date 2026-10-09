@@ -26,6 +26,7 @@ Both Deno and Bun are written with Rust, while Node.js is written with C++.
     columns: (auto, auto, auto, auto, auto),
     inset: 10pt,
     align: horizon,
+    fill: (x, y) => if y == 0 { green.lighten(60%) },
     table.header(
       [*JSRE*], [*Engine*], [*Language*], [*Node.js compat*], [*Complexity*],
     ),
