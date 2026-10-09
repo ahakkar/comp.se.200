@@ -26,7 +26,7 @@
 - For repetitive tests we shall use each() or similar instead of explicit loops.
 - We shall use test coverage reports as a method to find untested code, not just a KPI.
 
-== Detailed unit test example <detailed-unit-test-example>
+== Detailed unit tests for two functions <detailed-unit-test-examples>
 
 #figure(
   table(
@@ -39,16 +39,25 @@
     [T1], [Strings], [Happy path], [`'this is a string'`], [`'this is a string'`],
     [T2], [Numbers], [Converts numbers to string], [`-0`], [`'-0'`],
     [T3], [Null], [`null` handling], [`null`], [`''`],
-    [T4], [Arrays], [Array flattening], [`\[1, 2, 3\]`], [`'1,2,3'`],
+    [T4], [Arrays], [Array flattening], [`[1, 2, 3]`], [`'1,2,3'`],
     [T5], [Symbols], [Symbol handling], [`Symbol('foo')`], [`'Symbol('foo')'`],
   ),
   caption: [Unit tests for toString.js],
 ) <tbl-get>
 
-Provide detailed unit tests for two of the selected utility library functions. 
+#figure(
+  table(
+    columns: (auto, auto, auto, auto, auto),
+    inset: 10pt,
+    align: left,
+    table.header(
+      [*ID*], [*Test case*], [*Purpose*], [*Input*], [*Expected*],
+    ),
+    [T1], [Strings], [Happy path], [`'this is a string'`], [`'this is a string'`],
+  ),
+  caption: [Unit tests for function2.js],
+) <tbl-get>
 
-Design comprehensive set of unit tests for at least two of the utility library functions.
-You do not need to provide the code for them yet, but used parameters and expeted results/behavior and purpose of the test case is enough. 
 Note also if you need to stub anything for their unit testing. 
 
 == Other testing <other-testing>
