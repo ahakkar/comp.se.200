@@ -15,17 +15,20 @@
 
 = Tests <tests>
 
-Test contents
+== General design principles of unit tests <unit-test-principles>
 
-== In-text citations <in-text-citations>
+- We shall test the behaviour of the library's public API only.
+- We shall keep the tests Fast, Independent, Repeatable, Self-validating and Timely @martin2009clean[ch. 9].
+- We shall test only one concept per test, and give tests descriptive names @martin2009clean[ch. 9].
+- In addition to happy paths and documented functionality, we shall also test boundaries and edge cases.
+- We shall test the library's error handling and invalid input handling, including unexcpected types.
+- We shall avoid using mocks, instead using real objects and state whenever feasible.
+- For repetitive tests we shall use each() or similar instead of explicit loops.
+- We shall use test coverage reports as a method to find untested code, not just a KPI.
 
-For the unit testing of the library: Give short explanation of the general principles you shall apply when designing the unit tests 
-
-== In addition <in-addition>
+== Detailed unit test example <detailed-unit-test-example>
 
 Provide detailed unit tests for two of the selected utility library functions. 
-
-No AI usage allowed in this section (due to upcoming instructions in phase 2 for comparing human created tests with AI generated) 
 
 Design comprehensive set of unit tests for at least two of the utility library functions.
 You do not need to provide the code for them yet, but used parameters and expeted results/behavior and purpose of the test case is enough. 
