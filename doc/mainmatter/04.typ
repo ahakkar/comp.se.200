@@ -21,7 +21,7 @@
 - We shall keep the tests Fast, Independent, Repeatable, Self-validating and Timely @martin2009clean[ch. 9].
 - We shall test only one concept per test, and give tests descriptive names @martin2009clean[ch. 9].
 - In addition to happy paths and documented functionality, we shall also test boundaries and edge cases.
-- We shall test the library's error handling and invalid input handling, including unexcpected types.
+- We shall test the library's error handling and invalid input handling, including unexpected types.
 - We shall avoid using mocks, instead using real objects and state whenever feasible.
 - For repetitive tests we shall use each() or similar instead of explicit loops.
 - We shall use test coverage reports as a method to find untested code, not just a KPI.
@@ -55,12 +55,16 @@
     table.header(
       [*ID*], [*Test case*], [*Purpose*], [*Input*], [*Expected*],
     ),
-    [T1], [Strings], [Happy path], [`'this is a string'`], [`'this is a string'`],
+    [T1], [Valid str], [Converts a valid string to a number], [`'1.5'`], [`1.5`],
+    [T2], [Invalid str], [Should fail an invalid string], [`aabbcc`], [`NaN`],
+    [T3], [Valid num], [Should return valid num without change], [5],[5],
+    [T4], [Empty str], [Converts an empty string to 0], [''], [0],
+    [T5], [Neg numbers], [Handles negative number], [-10], [-10],
+    [T6], [Null], [Converts null to zero], [null], [0],
+    
   ),
   caption: [Unit tests for function2.js],
 ) <tbl-get>
-
-Note also if you need to stub anything for their unit testing. 
 
 == Other testing <other-testing>
 
@@ -69,24 +73,18 @@ Since the production environment of the project has not been defined, it is rath
 We can only make a recommendation about the testing tools and testing environment.
 
 However as an addition to unit tests other testing activities should be considered and probably used when it comes to the e-commerce application. The other planned testing activities would be:
-- Integration testing
-- Security testing
-- Performance and load testing
-- Usability testing
-- Acceptance testing
-"Addition information about these testing approaches can be found in Appendix XX"
-(laitetaanko näistä appendixiin linkki johonkin wikiin, esim https://en.wikipedia.org/wiki/Integration_testing ? Ei ole välttämätön mutta silloin tässä ei tarvitsis niitä avata)
+- #link("https://en.wikipedia.org/wiki/Integration_testing")[Integration_testing]
+- #link("https://en.wikipedia.org/wiki/Security_testing")[Security testing]
+- #link("https://en.wikipedia.org/wiki/Software_performance_testing")[Performance and load testing]
+- #link("https://en.wikipedia.org/wiki/Usability_testing")[Usability testing]
+- #link("https://en.wikipedia.org/wiki/Acceptance_testing")[Acceptance testing]
 
 In addition, it should be considered that the highest-risk areas of the application are likely to be the shopping cart functionality, checkout process, user authentication and all operations related to payment. Failures in the these areas are highly likely to negatively the affect customer experience. Therefore, testing in general should have high priority for these features. Both individual test cases and end-to-end customer journey testing should be applied to ensure the correct functionality.
 
-*Placeholder text below:*
-
-What kind of other testing should be performed in the context of the e-commerce store, given what you know from the description and the e2e scenarios you created. 
-The depth of the testing? 
-What is important?
-What are potential risky areas? 
-Provide guidance for the testers.
-
-Even if the actual test implementation in the 2nd phase will be more limited, this section is expected to discuss testing beyond unit tests.
-
 == AI and testing <ai-testing>
+
+In the application in question, using AI as a helper for testing and test creation could be very fruitful. However, it has to be acknowledged that using AI extensively without understanding the feedback it provides can possibly backfire. AI should and could be used as a guiding element and a helper rather than as a master that decides the factors of testing. In general, AI is a powerful tool when used wisely, but a potential liability when relied upon blindly, much like fire.
+
+After a person with knowledge of unit testing or similar software platforms has prepared the basic framework for the unit tests, AI could be used to enhance them and to see if it could offer something extra or if something has been forgotten. AI can also be very effective in detecting logical errors in code. The person using AI just has to understand what the code does and what is being offered by the AI.
+
+So far, in this document, AI has been used for language purposes and not for content creation per se.
