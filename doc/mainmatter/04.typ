@@ -73,18 +73,18 @@ Since the production environment of the project has not been defined, it is rath
 We can only make a recommendation about the testing tools and testing environment.
 
 However as an addition to unit tests other testing activities should be considered and probably used when it comes to the e-commerce application. The other planned testing activities would be:
-- #link("https://en.wikipedia.org/wiki/Integration_testing")[Integration_testing]
+- #link("https://en.wikipedia.org/wiki/Integration_testing")[Integration testing]
 - #link("https://en.wikipedia.org/wiki/Security_testing")[Security testing]
 - #link("https://en.wikipedia.org/wiki/Software_performance_testing")[Performance and load testing]
 - #link("https://en.wikipedia.org/wiki/Usability_testing")[Usability testing]
 - #link("https://en.wikipedia.org/wiki/Acceptance_testing")[Acceptance testing]
 
-In addition, it should be considered that the highest-risk areas of the application are likely to be the shopping cart functionality, checkout process, user authentication and all operations related to payment. Failures in the these areas are highly likely to negatively the affect customer experience. Therefore, testing in general should have high priority for these features. Both individual test cases and end-to-end customer journey testing should be applied to ensure the correct functionality.
+In addition, it should be considered that the highest-risk areas of the application are likely to be the shopping cart functionality, checkout process, user authentication and all operations related to payment. Failures in the these areas are highly likely to negatively affect the customer experience. Therefore, testing in general should have high priority for these features. Both individual test cases and end-to-end customer journey testing should be applied to ensure the correct functionality.
 
 == AI and testing <ai-testing>
 
-In the application in question, using AI as a helper for testing and test creation could be very fruitful. However, it has to be acknowledged that using AI extensively without understanding the feedback it provides can possibly backfire. AI should and could be used as a guiding element and a helper rather than as a master that decides the factors of testing. In general, AI is a powerful tool when used wisely, but a potential liability when relied upon blindly, much like fire.
+In the application in question, using AI as a helper for testing and test creation could be very fruitful. However, it has to be acknowledged that using AI extensively without understanding the feedback it provides, can possibly backfire. AI should and could be used as a guiding element and a helper rather than as a master that decides the factors of testing. In general, AI is a powerful tool when used wisely, but a potential liability when relied upon blindly, much like fire.
 
 After a person with knowledge of unit testing or similar software platforms has prepared the basic framework for the unit tests, AI could be used to enhance them and to see if it could offer something extra or if something has been forgotten. AI can also be very effective in detecting logical errors in code. The person using AI just has to understand what the code does and what is being offered by the AI.
 
-So far, in this document, AI has been used for language purposes and not for content creation per se.
+So far, AI has been used in this document to improve grammar and proof read the text, rather than to generate content itself.
