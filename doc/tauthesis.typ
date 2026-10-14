@@ -478,7 +478,7 @@
 
 		= Use of artificial intelligence in this work
 
-		Artificial intelligence (AI) has been used in my thesis:
+		Artificial intelligence (AI) has been used in our report:
 
 		#if usedAI [
 			#grid(

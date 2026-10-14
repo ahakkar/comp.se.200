@@ -8,7 +8,7 @@
 
 == Names and versions of AI tools
 
-I hereby declare, that the AI-based applications used in this work are as follows:
+We hereby declare, that the AI-based applications used in this work are as follows:
 
 #table(
 	align: top + left,
