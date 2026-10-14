@@ -43,6 +43,7 @@ It is the simplest to get started with, just run a single pre-compiled binary.
 It comes with a runtime, package manager, bundler, test runner and native TypeScript and JSX support.
 Bun can also create test coverage files in many formats, including lcov, which can be directly plugged into a GitHub Coveralls CI Action.
 
+As a downside, Bun's built-in tester does not do branch coverage, but we hope in the project's scope it is an acceptable compromise.
 Considering the recent rapid rise of AI generated code and exploits, reducing the attack surface by minimizing the amount of dependencies to zero seems to be a prudent choice.
 Bun has no dependencies itself and we don't need to install any packages to be able to test our software.
 
