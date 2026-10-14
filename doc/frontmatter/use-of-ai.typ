@@ -19,8 +19,8 @@ We hereby declare, that the AI-based applications used in this work are as follo
 	),
 	[Claude web chat],
 	[Sonnet 5.5. High],
-	[...],
-	[...],
+	[ChatGPT],
+	[GPT-6],
 )
 
 == Purpose of using AI tools
