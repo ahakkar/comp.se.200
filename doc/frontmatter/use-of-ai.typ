@@ -17,16 +17,23 @@ I hereby declare, that the AI-based applications used in this work are as follow
 		[*Application*],
 		[*Version*]
 	),
-	[...],
-	[...],
+	[Claude web chat],
+	[Sonnet 5.5. High],
 	[...],
 	[...],
 )
 
 == Purpose of using AI tools
 
-Provide a _detailed_ explanation of the purpose and application of AI tools during your thesis process.
+We used abovementioned AI tools as a search engine, and to clarify the possible meaning of the task at hand.
+It feels like the Internet search engine result quality has gone down over the years, especially since the major use of LLM's for web page generation prolifirated after their mass introduction in 2023.
+An AI chat can respond more specifically to user requests about what sources could be further investigated, when the user wants to expand their knowledge on a certain subject.
 
 == Parts of this work where AI tools were used
 
-List all the steps and sections of your thesis where AI has been applied during your thesis process.
+Work on understanding using the Tauthesis Typst template and Typst syntax.
+Transpiling Draw.io diagram screen captures to Mermaid's DSL.
+Suggesting alternative JavaScript runtime engines for Node.js to explore.
+Suggesting a potential ranking method for prioritizing the functions of the library to be tested.
+Generating Python code which creates a template JSON for users to fill.
+Generating Typst code which reads the JSON and draws the Prioritization matrix table on apppendix @lib-prio-matrix.
