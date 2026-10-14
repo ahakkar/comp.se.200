@@ -9,9 +9,10 @@
 //
 
 #let appendixFiles = (
+  "Seq2.typ",
   "A.typ",
   "B.typ",
-  "C.typ",
+  "C.typ",  
   )
 
 
