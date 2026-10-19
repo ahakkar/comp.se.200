@@ -30,5 +30,5 @@ As a result we found out testing should be prioritized to filter, toNumber, isEm
 
 To implement unit tests and generate test reports, we recommend using Bun.
 Out of the evaluated options Bun is a simple zero-dependency product which should be more than enough for the testing purposes.
-We also present the general design principles of unit tests we shall use when implementing tests, and give example unit tests for toString and toInteger.
-Other types of testing and using AI in testing is also covered in the end of the test plan.
+We also present the general design principles of unit tests we shall use when implementing tests, and give example unit tests for toString and toNumber.
+Other types of testing and using AI in testing is also covered in the @tests\th chapter.

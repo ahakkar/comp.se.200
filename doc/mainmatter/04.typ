@@ -28,7 +28,7 @@
 
 == Unit tests for two functions <detailed-unit-test-examples>
 
-As a note, these tests will be a lot more comprehensive, by examining boundary value handling more closely, using each() to test various different values and types in a loop etc. as described above in the general design principles.
+As a note, these tests will be implemented more comprehensively, for example by examining boundary value handling more closely, using each() to test various different values and types in a loop etc. as described above in the general design principles.
 
 #figure(
   table(
@@ -65,7 +65,7 @@ As a note, these tests will be a lot more comprehensive, by examining boundary v
     [T6], [Null], [Converts null to zero], [null], [0],
     
   ),
-  caption: [Unit tests for toInteger.js],
+  caption: [Unit tests for toNumber.js],
 ) <tbl-get>
 
 == Other testing <other-testing>
@@ -74,9 +74,8 @@ For E2E tests Playwright is a common choice, which can be used to automate brows
 Since the production environment of the project has not been defined, it is rather difficult to say with absolute certainty which tools should be chosen.
 We can only make a recommendation about the testing tools and testing environment.
 
-However as an addition to unit tests other testing activities should be considered and probably used when it comes to the e-commerce application. The other planned testing activities would be:
+In addition to unit tests, other testing activities should be considered and used when it comes to the E-Commerce application. Used terminology follows the ISTQB glossary @istqb-glossary. The other planned testing activities would be:
 
-Terminology follows the ISTQB glossary @istqb-glossary.
 
 #figure(
   table(
@@ -104,7 +103,6 @@ In the application in question, using AI as a helper for testing and test creati
 
 After a person with knowledge of unit testing or similar software platforms has prepared the basic framework for the unit tests, AI could be used to enhance them and to see if it could offer something extra or if something has been forgotten. AI can also be very effective in detecting logical errors in code. The person using AI just has to understand what the code does and what is being offered by the AI.
 
-So far, AI has been used in this document to improve grammar and proof read the text, rather than to text generate content itself.
 The largest problem of using AI is that it athropies the user's skills and prevents the user from even learning any real skills at all.
 For example, an AI agent could be used to trivially generate the whole test plan, or the unit tests, but what would the user of such tool learn in that case?
 At least not how to do it by themselves, so they are less likely to be able to judge the outpuf of the AI.
@@ -113,5 +111,5 @@ When the user is not able to judge the output of AI due to their lack of knowled
 Especially at University level it is perhaps the most important task of a student to learn the subject matter by themselves.
 Even if today's firms do not appear to value human knowledge, instead chasing the result of everlasting growth in revenue and dividends, a student will do themselves a disservice by relying on AI too much during their studies.
 
-Nevertheless all this is problematic for a student, since it seems to be a very important to master the efficient use of AI tools, agents and other AI practices, and experiment with them especially by doing hobby projects.
-That way the student can try to present themselves as 'AI Native' when applying for jobs, and thus raise their market value in the eyes of potential employers.
+Nevertheless all of this is problematic for a student, since it seems to be a very important to master the efficient use of AI tools, agents and other AI practices. Experimentation with them should be concentrated to primarily hobby projects and other projects.
+That way the student can try to present themselves as 'AI Native' when applying for jobs, and thus raise their market value in the eyes of potential employers, and still learn useful skills at school.

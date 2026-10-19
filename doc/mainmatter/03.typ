@@ -15,7 +15,7 @@
 
 = Tools and reporting <tools>
 
-Since JavaScript is often a just-in-time compiled language, it requires a JavaScript runtime environment.
+Since JavaScript is generally a just-in-time compiled language, it requires a JavaScript runtime environment.
 Based on provided project requirements, at minimum the tools used should be additionally able to run tests for JavaScript files, and generate test coverage reports.
 Some of the most popular choices to run JavaScript locally are Node.Js, Bun and Deno.
 They all achieve roughly the same goals with different technical solutions.
@@ -50,7 +50,7 @@ Bun has no dependencies itself and we don't need to install any packages to be a
 == Testing environment <testing-environment>
 
 For unit testing environment, we recommend *Bun*.
-If it does not work out based on limited amount of unit in phase one, we can switch to Node.js and Jest for phase two. 
+If it does not work out based on limited amount of unit testing in phase one, we can switch to Node.js and Jest for phase two. 
 Bun's Jest-style tests should be easily portable in that case.
 
 Bun can be installed for example with these three methods @bun-install:
@@ -68,9 +68,9 @@ An example of what the file could look like can be found from @example-coveralls
 
 == Reporting <reporting>
 
-This document is a snapshot, so it will be not be updated later as testing is ongoing.
+This document is a snapshot, so it will be not be updated later as testing proceeds.
 To consolidate information to a single source, so stakeholders don't need to browse between many tools and sites, we recommend using only GitHub for everything.
-Instead GitHub automation on each push to `main` will generate a JUnit XML, console output and coveralls test coverage.
+GitHub automation on each push to `main` will generate a JUnit XML, console output and coveralls test coverage.
 
 A dedicated `test_status.md` file on the GitHub could be manually kept upt to date to indicate how much testing has been done to each file.
 It could be possible to add a small Coveralls badge to the `README.md`, which is a common strategy in many software projects.
@@ -98,7 +98,7 @@ For this use severity labels such as `blocks-adoption` and `minor` should be suf
 - All in-scope ten functions have been tested by the planned test cases
 - All planned tests have been executed, with no blocked or unexplainably skipped tests
 - All found bugs are documented as GitHub issues
-- Test coverage targets have been met (100 % of functions, 80 % of statements, 70 % of branches)
+- Test coverage targets have been met (100 % of functions, 80 % of statements)
 - Results are summarized in test_status.md (pass/fail counts, open bugs by severity, known limitations)
 - Recommendation to adopt / wrap / don't adopt the utility library
 

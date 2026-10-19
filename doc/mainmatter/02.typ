@@ -17,7 +17,7 @@
 
 == End-to-End Scenarios <scenarios>
 
-The following four scenarios represent common user interactions with the e-commerce store. They are not presented in any particular order
+The following four scenarios represent common user interactions with the E-Commerce store. They are not presented in any particular order
 of importance. Together, they cover several of the store's core functionalities and provide a basis for identifying some of the functionality
 that needs to be tested. It is also worth noting that the scenarios described here are primarily so called "happy-path" -scenarios, where the expected 
 outcome is attained. The last scenario contains an unsuccessful action for a customer, however the overall scenario still represents an expected system behavior.
@@ -50,7 +50,7 @@ Due to the large size of the diagram, it can be found separately at @cart-edits-
 
 === Scenario 3
 
-Producer adds a new product: Producer of a product logs into the producer view -> enters a product information with mandatory fields -> submits the product -> e-commerce store validates the mandatory fields and the input format -> product is added -> the new product can be found and purchased in the e-commerce store.
+Producer adds a new product: Producer of a product logs into the producer view -> enters a product information with mandatory fields -> submits the product -> E-Commerce store validates the mandatory fields and the input format -> product is added -> the new product can be found and purchased in the E-Commerce store.
 
 This scenario is being useful as it is doing the product validation and validating mandatory input fields and possible type checking for price etc. Obviously it also covers the case of a producer adding a new product into the store.
 
@@ -89,14 +89,12 @@ We recommend the following functions to be chosen for further testing:
 - `filter, toNumber, isEmpty, reduce, toString`
 - `get, toInteger, slice, difference, memoize`
 
-_Any other testing scope or responsibility related information_
-
 == Testing related assumptions <testing-assumptions>
 
 There are assumptions that are made considering the testing and they are following:
-- Network connectivity is available during the usage. Currently network outage is outside of the testing scope
-- Third-party services such as the payment services are available and functioning normally
-- A viable test data exists and can be modified freely during testing. Test data should be sufficiently similar to an actual production data
-- Tests have necessary access to different user profiles (user/producer)
-- The utility library source code is available for the unit tests
-- The e-commerce store provides needed documentation for the testers. The expected behavior of the system should be determinable with the documents
+- Network connectivity is available. Currently network outage is outside of the testing scope.
+- Third-party services such as the payment services are available and functioning normally.
+- Viable test data exists and can be modified freely during testing. Test data should be sufficiently similar to an actual production data.
+- Tests have necessary access to different user profiles (user/producer).
+- The utility library source code is available for the unit tests.
+- The E-Commerce store provides needed documentation for the testers. The expected behavior of the system should be determinable with the documents.
