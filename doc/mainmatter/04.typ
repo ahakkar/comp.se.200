@@ -65,7 +65,7 @@ As a note, these tests will be a lot more comprehensive, by examining boundary v
     [T6], [Null], [Converts null to zero], [null], [0],
     
   ),
-  caption: [Unit tests for function2.js],
+  caption: [Unit tests for toInteger.js],
 ) <tbl-get>
 
 == Other testing <other-testing>
