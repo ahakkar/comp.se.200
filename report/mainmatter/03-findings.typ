@@ -15,6 +15,14 @@
 
 = Findings and conclusions
 
-- Make reports of any bugs or issues you happen to find (if any). You must also make proper bug reports of the issues you find even if you create reports, such as .html files, automatically or even if you fixed the bug. While it is typical that unit testing level bugs get fixed rather than reported, in this assignment fixing the bugs is not expected, but reporting is. The reports themselves should be in appendixes or another suitable place for collection of bug reports (for example Github Issues) but you should summarize the findings in the main report as well as refer to where the bugs are stored.
-- Estimate the overall quality of the tested library. Is it ready for production? Should it be used with the E-Commerce application? Is the E-Commerce application ready for production/did it pass your 'quality gates'?
-- Estimate the test coverage. Was the library "fully tested"? How about the E-Commerce application? Is there a need for further tests?
+#highlight(fill: red.lighten(70%))[
+  - Make reports of any bugs or issues you happen to find (if any). You must also make proper bug reports of the issues you find even if you create reports, such as .html files, automatically or even if you fixed the bug. While it is typical that unit testing level bugs get fixed rather than reported, in this assignment fixing the bugs is not expected, but reporting is. The reports themselves should be in appendixes or another suitable place for collection of bug reports (for example Github Issues) but you should summarize the findings in the main report as well as refer to where the bugs are stored.
+]
+
+#highlight(fill: red.lighten(70%))[
+  - Estimate the overall quality of the tested library. Is it ready for production? Should it be used with the E-Commerce application? Is the E-Commerce application ready for production/did it pass your 'quality gates'?
+]
+
+#highlight(fill: red.lighten(70%))[
+  - Estimate the test coverage. Was the library "fully tested"? How about the E-Commerce application? Is there a need for further tests?
+]
