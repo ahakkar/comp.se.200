@@ -10,10 +10,11 @@
 //
 
 #let mainMatterFiles = (
-  "01.typ",
-  "02.typ",
-  "03.typ",
-  "04.typ",
+  "01-intro.typ",
+  "02-ci.typ",
+  "03-findings.typ",
+  "04-ai.typ",
+  "05-feedback.typ",
 )
 
 #for file in mainMatterFiles {
