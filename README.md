@@ -1,3 +1,9 @@
+# COMP.SE.200 Software Testing course project
+
+TUNI Autumn 2026
+
+![Coverage](https://github.com/ahakkar/comp.se.200/actions/workflows/coverage.yml/badge.svg)
+ [![Coverage Status](https://coveralls.io/repos/github/ahakkar/comp.se.200/badge.svg?branch=main)](https://coveralls.io/github/ahakkar/comp.se.200/?branch=main) 
 # New project-wide README.md
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
