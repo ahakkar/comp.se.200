@@ -39,10 +39,14 @@ The coverage results can be seen at the `README.md` file on project root, as Cov
 Bun can be installed by various methods depending on the user's operating system.
 The instructions can be found form our Test plan or from Bun's website at https://bun.com.
 After Bun has been installed, tests can be run on project root with the following command:
-- `bun test --coverage`
+#pad(left: 2em)[
+  - `bun test --coverage`
+]
 
 A test coverage file in lcov format can be generated with the command: 
-- `bun test --coverage --coverage-reporter=lcov`
+#pad(left: 2em)[
+  - `bun test --coverage --coverage-reporter=lcov`
+]
 
 The file is by default saved to coverage/lcov.info, and overwritten each time.
 
