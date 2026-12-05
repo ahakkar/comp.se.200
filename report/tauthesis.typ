@@ -1426,6 +1426,7 @@
  *
 ***/
 
+/* disable abstract, not needed for report
 #let abstract(
 	author,
 	maintitle,
@@ -1544,6 +1545,7 @@
 	#set par(justify: false)
 
 ]
+*/
 
 /**
  *
@@ -2613,7 +2615,7 @@
 
 	set par( justify : true )		
 
-	
+	/* disable abstract, not needed for report
 	if language == finnish {
 		abstract(
 			author,
@@ -2705,6 +2707,7 @@
 	} else {
 		panic( templateName + ": received an unknown language " + language + ". Must be one of {\"fi\", \"en\"}" )
 	}
+	*/
 
 	// Adjust how ToC entries appear in their respective listings.
 

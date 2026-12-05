@@ -6,7 +6,7 @@
   description: "The Typst source code for the front matter section describing how AI was used in producing this work.",
 )
 
-== Names and versions of AI tools <use-of-ai>
+== Names and versions of AI tools
 
 We hereby declare, that the AI-based applications used in this work are as follows:
 
@@ -19,13 +19,12 @@ We hereby declare, that the AI-based applications used in this work are as follo
 	),
 	[Claude web chat],
 	[Sonnet 5.5. High],
-	[ChatGPT],
-	[GPT-6],
 )
 
 == Purpose of using AI tools
 
-asdf
+AI web chat was used to generate the mandatory test function files.
+
 == Parts of this work where AI tools were used
 
-asdf
+The two `function.AI.test.js` files in `/lib/test` folder of the project's code repository.

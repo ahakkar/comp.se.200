@@ -159,7 +159,7 @@ Mikko Partanen 151688533"
 
 //// English metadata.
 
-#let faculty = "Faculty of Information Technology and Communication Sciences"
+#let faculty = "Faculty of Information Technology and Communication Sciences\nCOMP.SE.200 Software Testing"
 #let keywords = ("keyword1", "keyword2", "...")
 #let location = "Tampere"
 #let subtitle = "" // or none without the ""
