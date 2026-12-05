@@ -15,14 +15,16 @@
 
 = AI and testing
 
-#highlight(fill: red.lighten(70%))[
-  - In part one, you were required to discuss how AI could be used in (designing and implementing) testing. Did you use AI as discussed in the plan? If not, why didn't you? Did you think of other uses for AI in testing after you did the actual implementation and testing phase?
-]
+Use of AI for this Test Report is covered at Use of AI section in frontmatter.
+During testing AI was used as discussed in the plan, to supplement testing done by humans.
+Basically that meant producing the two AI generated test files for the mandatory AI tests, labeled as function.AI.test.js in `/lib/test`.
+They were generated with one shot prompt with Claude Opus 5.5 'high' in the web browser on www.claude.ai. 
+The prompt and the function files and any additional function files the files recursively included were pasted to the AI chat.
+Resulting test file was saved to the project's files.
 
-#highlight(fill: red.lighten(70%))[
-  - If you used AI for any other parts beyond the required unit test design for the two functions, describe how it was used (either in the impementation or in the report) and consider any potential pros and cons of the ways you ended up using it in this assignment and if you have changed your opinions or recognized new pros/cons/ways compared to the phase 1 (this section also serves as your AI usage declaration from university perspective).
-]
+AI could be used to generate a full test suite with AI for the whole library, including the `/internal` folder.
+It wouldn't make that much sense, as described in previous chapter, but it is possible, and the work would get done fast.
+Ai could also be sued to generate E2E tests with Playwright, Integration tests, basically the whole test suite.
+The only question is how good the AI generated tests are.
+That the tests exist and they cover a certain number of the tested software could be good enough for the company.
 
-#highlight(fill: red.lighten(70%))[
-  - If you did not use AI, reflect back for your plan 1 ideas and consider if you still agree that they would have been potential ways to utilize AI in this project or if you if you have changed your opinions or recognized new pros/cons/ways compared to the phase 1.
-]

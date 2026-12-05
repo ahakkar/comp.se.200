@@ -42,10 +42,19 @@ As a summary, the following functions were tested:
   caption: [Test coverage report for the tested functions. Note, line coverage represents only the tested function's coverage, and the .internal functions they call are not part of the coverage, since they are assumed to be perfectly bug-free.],
 ) <tbl-get>
 
-#highlight(fill: red.lighten(70%))[
-  - Estimate the overall quality of the tested library. Is it ready for production? Should it be used with the E-Commerce application? Is the E-Commerce application ready for production/did it pass your 'quality gates'?
-]
+Shortly, the utility library should not be used with the E-Commerce application.
+It could be used, but it does not make much sense to use it.
+Performed testing passes our unit testing quality gates outlined in the Test Plan section 3.4.
 
-#highlight(fill: red.lighten(70%))[
-  - Estimate the test coverage. Was the library "fully tested"? How about the E-Commerce application? Is there a need for further tests?
-]
+Overall the quality of the library is decent, but it is a legacy library, meaning no proper docs or test exist for it.
+Considering the alternatives like LODASH, documenting, testing and fixing a custom library does not make financial sense.
+The path of least resistance and least amount of money used would be to use an existing popular JavaScript utility library, which someone else maintains.
+It would then be off the company's balance sheet - no ongoing maintenance costs, development costs, testing costs or other costs related to a custom library no one else uses.
+Trying to commercialize the library does not make sense either - no one would want to real money for a basic JS utility library.
+
+Line coverage tells about the situation only partly, since many functions call the base functions in `/internal` folder.
+In addition, the .internal function's line coverage should be examined and evaluated.
+The coverage requirement should be part of CI, where a too low unit test coverage fails the CI.
+Next step would be fixing bugs, and then implementing UI testing with playwright, and integration testing to the E-Commerce application.
+Overall the testing done so far for the utility library gives a basic overview of a slice of the library.
+It could be used as the starting point for proper testing of the library and E-Commerce application.

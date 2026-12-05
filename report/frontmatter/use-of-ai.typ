@@ -6,7 +6,7 @@
   description: "The Typst source code for the front matter section describing how AI was used in producing this work.",
 )
 
-== Names and versions of AI tools
+== Names and versions of AI tools <use-of-ai>
 
 We hereby declare, that the AI-based applications used in this work are as follows:
 
