@@ -50,6 +50,13 @@ A test coverage file in lcov format can be generated with the command:
 
 The file is by default saved to coverage/lcov.info, and overwritten each time.
 
-#highlight(fill: red.lighten(70%))[
-  - Evaluate the similarities and differences in the test suites you created with AI vs self-designed. (More instructions about this was given under the Unit testing expectations -section.)
-]
+Compared to user designed & written tests, AI wrote a lot more test cases, which supposedly test the functions more thoroughly. 
+AI was significantly more motivated in doing edge case testing, negative case testing, examining all kinds of input values including various types, null and undefined, objects etc.
+AI generated tests also exercise various rather uncommon looking cases, like providing a deeply-nested (1000) array to toString.
+
+Overall AI test cases represent a lot better knowledge of JavaScript and it's intimacies, than one or two web development courses from years ago really teach.
+To reach the same level of apparent thoroughness, it would require probaby years of work to get to the same level.
+Much of the testing need is caused by JavaScript's type system.
+Many test cases could simply be discarded with a statically typed programming language like Rust.
+On the other hand, currently world runs on JavaScript - not just regular consumer web apps, but also large automation system monitoring in factories all around the world, for example.
+Thus JavaScript programming and testing skills are valuable for many people, even when it's not the ideal programming language.
