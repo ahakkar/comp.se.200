@@ -8,8 +8,7 @@
 // thesis there.
 //
 
-#let appendixFiles = (
-  "A.typ", 
+#let appendixFiles = (  
   )
 
 
