@@ -17,7 +17,8 @@
 
 Coveralls is a SaaS that tracks and displays test coverage over time.
 The simple Coveralls GitHub action, as described in the Test plan's Appendix B, and the GitHub Issue template, as described in Test plan's Appendix C, were used as is.
-The only change from Test plan was to drop reporting of the ongoing testing status to `test_status.md` file on GitHub, due to time pressure.
+The two changes from Test plan was to drop reporting of the ongoing testing status to `test_status.md` file on GitHub, due to time pressure.
+We also added, based on Test Plan feedback, a finer-grained severity categorization for our Bug report template (critical, major, minor, trivial), and also priority labels (P1, P2, P3) for GitHub issues.
 
 #figure(
   raw(read("../code/ci.yml"), lang: "yaml", block: true),

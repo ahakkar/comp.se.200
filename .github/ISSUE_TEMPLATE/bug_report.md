@@ -23,8 +23,12 @@ assignees: ""
 
 ## Severity
 <!-- Delete the ones that don't apply -->
-- [ ] Blocks adoption: Prevents the function to be used due to a critical bug.
-- [ ] Minor: cosmetic bug or edge case
+- [ ] Critical: function unusable for common input, data corruption or security impact, no workaround
+- [ ] Major: throws or returns a wrong result for a valid input, workaround exists
+- [ ] Minor: edge case or undocumented behavior
+- [ ] Trivial: docs, typos, message wording
+
+# Priority
 
 ## Environment
 - JavaScript Runtime version:
