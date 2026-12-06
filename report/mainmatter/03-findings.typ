@@ -29,7 +29,7 @@ As a summary, the following functions were tested:
       [*Function*], [*Line coverage*], [*Bugs found*],
     ),
     [`difference.js`], [100 %], [0],
-    [`filter.js`], [100 %], [1 #highlight(fill: red.lighten(70%))[(not reported as issue]],
+    [`filter.js`], [100 %], [1],
     [`get.js`], [100 %], [0],
     [`isEmpty.js`], [96.7 %], [0],
     [`memoize.js`], [100 %], [0],
