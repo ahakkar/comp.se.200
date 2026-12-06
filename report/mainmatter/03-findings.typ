@@ -15,7 +15,7 @@
 
 = Findings and conclusions
 
-#highlight(fill: red.lighten(70%))[N (fixme)] issues were found and they are reported on GitHub at the project repository's Issue board: https://github.com/ahakkar/comp.se.200.
+Four (4) issues were found and they are reported on GitHub at the project repository's Issue board: https://github.com/ahakkar/comp.se.200.
 Tests failing due to existing bugs are marked as `test.failing()` in unit tests.
 As a summary, the following functions were tested:
 

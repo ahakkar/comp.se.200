@@ -90,11 +90,31 @@
 
 #show: tauthesis.bibSettings.with(metadata.language)
 
+/*
 #bibliography(
 	style: metadata.citationStyle,
 	target: selector(cite).before(<publicationMatter>),
 	"bibliography." + metadata.bibFileSuffix
 )
+*/
+
+#context {
+	let explicitCites = query(
+		selector(cite).before(<publicationMatter>)
+	)
+
+	let bibliographyRefs = query(
+		selector(ref).before(<publicationMatter>)
+	).filter(r => query(r.target).len() == 0)
+	
+	if explicitCites.len() + bibliographyRefs.len() > 0 {
+		bibliography(
+			style: metadata.citationStyle,
+			target: selector(cite).before(<publicationMatter>),
+			"bibliography." + metadata.bibFileSuffix
+		)
+	}
+}
 
 // Place appendix-related chapters into the appendix index file.
 
